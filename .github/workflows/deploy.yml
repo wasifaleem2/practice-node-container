@@ -9,7 +9,7 @@ on:
       - main
 
 env:
-  APP_NAME: node-practice-ap
+  APP_NAME: node-app-for-practice
   CONTAINER_APP_ENV: pipeline-env
   IMAGE_NAME: practice-backend
 
